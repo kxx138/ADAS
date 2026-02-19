@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>AutoPilot? (ADAS Finder) | Find the Best Driver-Assist System</title>
+    <meta name="description" content="Compare driver-assist and hands-free highway systems in plain English. Take a quick quiz, view rankings, and find models that fit your budget and driving style.">
+    <meta property="og:title" content="AutoPilot? (ADAS Finder)">
+    <meta property="og:description" content="Find the best driver-assist or hands-free highway system for your life.">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="./assets/img/og-image.svg">
+    <meta property="og:url" content="./">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;600;700&family=Merriweather:wght@700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./assets/css/styles.css">
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+
+    <header class="site-header">
+      <div class="header-inner">
+        <a class="brand" href="./">AutoPilot? (ADAS Finder)</a>
+        <nav class="site-nav" aria-label="Main">
+          <ul>
+            <li><a aria-current="page" href="./">Home</a></li>
+            <li><a href="./quiz/">Quiz</a></li>
+            <li><a href="./rankings/">Rankings</a></li>
+            <li><a href="./guides/">Guides</a></li>
+            <li><a href="./glossary/">Glossary</a></li>
+            <li><a href="./about/">About</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main-content" class="container">
+      <section class="hero">
+        <h1>Find the best driver-assist / hands-free highway system for your life.</h1>
+        <p>
+          ADAS shopping is confusing. We make it practical: compare systems by weather performance, monitoring strictness,
+          highway confidence, and budget.
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" data-track-event="home_quiz_cta" href="./quiz/">Take the 2-minute quiz</a>
+          <a class="btn btn-secondary" data-track-event="home_rankings_cta" href="./rankings/">Browse rankings</a>
+        </div>
+      </section>
+
+      <section aria-labelledby="featured-heading">
+        <div class="section-head">
+          <h2 id="featured-heading">Featured picks</h2>
+          <p class="inline-note">Top 3 by base score</p>
+        </div>
+        <div id="featured-picks" class="card-grid" aria-live="polite"></div>
+      </section>
+
+      <section class="disclaimer" aria-label="Safety disclaimer">
+        <strong>Safety note:</strong> Driver assistance is not self-driving. You must stay attentive, keep your hands ready,
+        and follow your vehicle manual and local laws.
+      </section>
+
+      <section class="card" aria-labelledby="updates-home">
+        <h2 id="updates-home">Get updates on top systems</h2>
+        <p class="inline-note">Static-friendly signup: opens your email app with a prefilled message.</p>
+        <form class="email-capture form-grid" data-source="home" novalidate>
+          <div>
+            <label for="home-email">Email address</label>
+            <input id="home-email" name="email" type="email" autocomplete="email" required placeholder="you@example.com">
+            <p class="help">We will open your default email app to send the request.</p>
+          </div>
+          <div>
+            <button class="btn btn-primary" type="submit">Get updates</button>
+            <button class="btn btn-secondary" type="button" data-copy-email>Copy email address</button>
+            <p class="status" data-email-status aria-live="polite"></p>
+          </div>
+        </form>
+      </section>
+    </main>
+
+    <footer class="foot-disclosure">
+      <div class="footer-inner">
+        <p><strong>Disclosure:</strong> Some links are affiliate links. If you click and buy, we may earn a commission at no extra cost to you.</p>
+        <p class="inline-note">Information is educational, not legal or driving safety certification advice.</p>
+        <div class="footer-links" aria-label="Footer links">
+          <a href="./">Home</a>
+          <a href="./quiz/">Quiz</a>
+          <a href="./rankings/">Rankings</a>
+          <a href="./guides/">Guides</a>
+          <a href="./glossary/">Glossary</a>
+          <a href="./about/">About &amp; Disclaimer</a>
+        </div>
+      </div>
+    </footer>
+
+    <script type="module" src="./assets/js/home.js"></script>
+  </body>
+</html>

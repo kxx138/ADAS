@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-label="AutoPilot ADAS Finder">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0f3f6b"/>
+      <stop offset="100%" stop-color="#1f7a8c"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <rect x="80" y="110" width="1040" height="410" rx="26" fill="rgba(255,255,255,0.08)" stroke="rgba(255,255,255,0.25)"/>
+  <text x="120" y="250" fill="#ffffff" font-size="64" font-family="Merriweather, Georgia, serif">AutoPilot? (ADAS Finder)</text>
+  <text x="120" y="330" fill="#d9eef7" font-size="34" font-family="Barlow, Helvetica Neue, sans-serif">Find the right driver-assist system for your life.</text>
+</svg>

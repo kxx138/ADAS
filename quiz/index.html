@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>ADAS Finder Quiz | AutoPilot?</title>
+    <meta name="description" content="Take a quick ADAS Finder quiz to get your top 3 driver-assist and hands-free system matches with transparent scoring.">
+    <meta property="og:title" content="ADAS Finder Quiz">
+    <meta property="og:description" content="Answer 6 quick questions and get your best ADAS matches.">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="../assets/img/og-image.svg">
+    <meta property="og:url" content="../quiz/">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;600;700&family=Merriweather:wght@700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../assets/css/styles.css">
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+
+    <header class="site-header">
+      <div class="header-inner">
+        <a class="brand" href="../">AutoPilot? (ADAS Finder)</a>
+        <nav class="site-nav" aria-label="Main">
+          <ul>
+            <li><a href="../">Home</a></li>
+            <li><a aria-current="page" href="../quiz/">Quiz</a></li>
+            <li><a href="../rankings/">Rankings</a></li>
+            <li><a href="../guides/">Guides</a></li>
+            <li><a href="../glossary/">Glossary</a></li>
+            <li><a href="../about/">About</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main-content" class="container">
+      <section class="hero">
+        <h1>ADAS Match Quiz</h1>
+        <p>Tell us how and where you drive. We will rank systems with a transparent 0-100 score and explain why each match appears.</p>
+      </section>
+
+      <section class="quiz-wrap" aria-labelledby="quiz-heading">
+        <h2 id="quiz-heading">Your preferences</h2>
+        <div class="progress" aria-live="polite">
+          <p id="progress-text">Step 1 of 6</p>
+          <div class="progress-bar" aria-hidden="true"><span id="progress-fill"></span></div>
+        </div>
+
+        <div id="quiz-step" class="step-panel"></div>
+        <p id="quiz-status" class="status" aria-live="polite"></p>
+
+        <div class="quiz-actions">
+          <button type="button" class="btn btn-secondary" id="quiz-prev">Previous</button>
+          <button type="button" class="btn btn-primary" id="quiz-next">Next</button>
+        </div>
+
+        <div id="quiz-results" class="hidden" aria-live="polite"></div>
+      </section>
+
+      <section class="disclaimer">
+        <strong>Reminder:</strong> Recommendations are informational, not a guarantee of performance in all roads or weather.
+      </section>
+
+      <section class="card" aria-labelledby="updates-quiz">
+        <h2 id="updates-quiz">Get updates as systems change</h2>
+        <form class="email-capture form-grid" data-source="quiz" novalidate>
+          <div>
+            <label for="quiz-email">Email address</label>
+            <input id="quiz-email" type="email" name="email" required placeholder="you@example.com" autocomplete="email">
+          </div>
+          <div>
+            <button class="btn btn-primary" type="submit">Get updates</button>
+            <button class="btn btn-secondary" type="button" data-copy-email>Copy email address</button>
+            <p class="status" data-email-status aria-live="polite"></p>
+          </div>
+        </form>
+      </section>
+    </main>
+
+    <footer class="foot-disclosure">
+      <div class="footer-inner">
+        <p><strong>Disclosure:</strong> Some links are affiliate links. If you click and buy, we may earn a commission at no extra cost to you.</p>
+        <p class="inline-note">Driver assistance is not self-driving. Stay attentive and keep control at all times.</p>
+        <div class="footer-links" aria-label="Footer links">
+          <a href="../">Home</a>
+          <a href="../quiz/">Quiz</a>
+          <a href="../rankings/">Rankings</a>
+          <a href="../guides/">Guides</a>
+          <a href="../glossary/">Glossary</a>
+          <a href="../about/">About &amp; Disclaimer</a>
+        </div>
+      </div>
+    </footer>
+
+    <script type="module" src="../assets/js/quiz.js"></script>
+  </body>
+</html>

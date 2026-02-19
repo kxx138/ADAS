@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Compare ADAS Systems | AutoPilot?</title>
+    <meta name="description" content="Compare up to three driver-assist systems side by side for hands-free capability, weather performance, strictness, and overall fit.">
+    <meta property="og:title" content="Compare ADAS Systems">
+    <meta property="og:description" content="Side-by-side ADAS comparison for your shortlist.">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="../assets/img/og-image.svg">
+    <meta property="og:url" content="../compare/">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;600;700&family=Merriweather:wght@700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../assets/css/styles.css">
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+
+    <header class="site-header">
+      <div class="header-inner">
+        <a class="brand" href="../">AutoPilot? (ADAS Finder)</a>
+        <nav class="site-nav" aria-label="Main">
+          <ul>
+            <li><a href="../">Home</a></li>
+            <li><a href="../quiz/">Quiz</a></li>
+            <li><a href="../rankings/">Rankings</a></li>
+            <li><a href="../guides/">Guides</a></li>
+            <li><a href="../glossary/">Glossary</a></li>
+            <li><a href="../about/">About</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main-content" class="container">
+      <section class="hero">
+        <h1>Compare ADAS systems</h1>
+        <p>Compare up to three systems side by side. Use <code>?items=slug1,slug2,slug3</code> in the URL or start from the quiz.</p>
+        <p><a class="btn btn-primary" href="../quiz/">Start quiz</a></p>
+      </section>
+
+      <p id="compare-status" class="status" aria-live="polite"></p>
+
+      <section id="compare-cards" class="compare-grid" aria-label="Comparison cards"></section>
+
+      <section class="table-wrap" aria-label="Comparison table">
+        <table>
+          <caption class="visually-hidden">Detailed comparison table</caption>
+          <thead>
+            <tr>
+              <th>System</th>
+              <th>Price band</th>
+              <th>Hands-free</th>
+              <th>Highway focus</th>
+              <th>City capable</th>
+              <th>Rain</th>
+              <th>Strictness</th>
+              <th>Notes</th>
+              <th>Listings</th>
+            </tr>
+          </thead>
+          <tbody id="compare-table-body"></tbody>
+        </table>
+      </section>
+
+      <section class="card" aria-labelledby="updates-compare">
+        <h2 id="updates-compare">Get shortlist updates</h2>
+        <form class="email-capture form-grid" data-source="compare" novalidate>
+          <div>
+            <label for="compare-email">Email address</label>
+            <input id="compare-email" type="email" name="email" required placeholder="you@example.com" autocomplete="email">
+          </div>
+          <div>
+            <button class="btn btn-primary" type="submit">Get updates</button>
+            <button class="btn btn-secondary" type="button" data-copy-email>Copy email address</button>
+            <p class="status" data-email-status aria-live="polite"></p>
+          </div>
+        </form>
+      </section>
+    </main>
+
+    <footer class="foot-disclosure">
+      <div class="footer-inner">
+        <p><strong>Disclosure:</strong> Some links are affiliate links. If you click and buy, we may earn a commission at no extra cost to you.</p>
+        <p class="inline-note">Driver assistance is not autonomous driving. The driver remains responsible at all times.</p>
+        <div class="footer-links" aria-label="Footer links">
+          <a href="../">Home</a>
+          <a href="../quiz/">Quiz</a>
+          <a href="../rankings/">Rankings</a>
+          <a href="../guides/">Guides</a>
+          <a href="../glossary/">Glossary</a>
+          <a href="../about/">About &amp; Disclaimer</a>
+        </div>
+      </div>
+    </footer>
+
+    <script type="module" src="../assets/js/compare.js"></script>
+  </body>
+</html>

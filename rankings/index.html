@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>ADAS Rankings | AutoPilot?</title>
+    <meta name="description" content="Filter and sort ADAS systems by score, weather performance, strictness, budget, EV options, and hands-free availability.">
+    <meta property="og:title" content="ADAS Rankings">
+    <meta property="og:description" content="Filter by your budget, weather, and preference for hands-free driving.">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="../assets/img/og-image.svg">
+    <meta property="og:url" content="../rankings/">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;600;700&family=Merriweather:wght@700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../assets/css/styles.css">
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+
+    <header class="site-header">
+      <div class="header-inner">
+        <a class="brand" href="../">AutoPilot? (ADAS Finder)</a>
+        <nav class="site-nav" aria-label="Main">
+          <ul>
+            <li><a href="../">Home</a></li>
+            <li><a href="../quiz/">Quiz</a></li>
+            <li><a aria-current="page" href="../rankings/">Rankings</a></li>
+            <li><a href="../guides/">Guides</a></li>
+            <li><a href="../glossary/">Glossary</a></li>
+            <li><a href="../about/">About</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main-content" class="container">
+      <section class="hero">
+        <h1>ADAS Rankings</h1>
+        <p>Use filters to narrow systems by price, weather confidence, monitoring strictness, EV support, and hands-free capability.</p>
+      </section>
+
+      <section class="card" aria-label="Filters and sorting">
+        <div class="controls">
+          <div>
+            <label for="filterPriceBand">Price band</label>
+            <select id="filterPriceBand">
+              <option value="">Any</option>
+              <option value="under-30">Under $30k</option>
+              <option value="30-45">$30k-$45k</option>
+              <option value="45-60">$45k-$60k</option>
+              <option value="60-plus">$60k+</option>
+            </select>
+          </div>
+          <div>
+            <label for="filterEv">EV options</label>
+            <select id="filterEv">
+              <option value="any">Any</option>
+              <option value="yes">EV available</option>
+              <option value="no">Gas/hybrid only</option>
+            </select>
+          </div>
+          <div>
+            <label for="filterHandsFree">Hands-free</label>
+            <select id="filterHandsFree">
+              <option value="any">Any</option>
+              <option value="yes">Yes</option>
+              <option value="no">No</option>
+            </select>
+          </div>
+          <div>
+            <label for="filterRainMin">Min rain performance</label>
+            <select id="filterRainMin">
+              <option value="1">1+</option>
+              <option value="2">2+</option>
+              <option value="3">3+</option>
+              <option value="4">4+</option>
+              <option value="5">5 only</option>
+            </select>
+          </div>
+          <div>
+            <label for="filterStrictnessMax">Max monitoring strictness</label>
+            <select id="filterStrictnessMax">
+              <option value="5">5 (any)</option>
+              <option value="4">4</option>
+              <option value="3">3</option>
+              <option value="2">2</option>
+              <option value="1">1 only</option>
+            </select>
+          </div>
+          <div>
+            <label for="sortBy">Sort by</label>
+            <select id="sortBy">
+              <option value="score">Score</option>
+              <option value="rain">Rain performance</option>
+              <option value="strictness">Least strict monitoring</option>
+              <option value="handsfree">Hands-free first</option>
+            </select>
+          </div>
+          <div>
+            <label for="viewMode">View mode</label>
+            <select id="viewMode">
+              <option value="table">Table</option>
+              <option value="cards">Cards</option>
+            </select>
+          </div>
+        </div>
+        <p id="rankings-status" class="status" aria-live="polite"></p>
+      </section>
+
+      <section id="rankings-table-wrap" class="table-wrap" aria-label="Rankings table">
+        <table>
+          <caption class="visually-hidden">ADAS rankings table</caption>
+          <thead>
+            <tr>
+              <th>System</th>
+              <th>Manufacturer</th>
+              <th>Score</th>
+              <th>Price</th>
+              <th>EV</th>
+              <th>Hands-free</th>
+              <th>Rain</th>
+              <th>Strictness</th>
+              <th>Listings</th>
+            </tr>
+          </thead>
+          <tbody id="rankings-table-body"></tbody>
+        </table>
+      </section>
+
+      <section id="rankings-cards" class="card-grid hidden" aria-label="Rankings cards"></section>
+
+      <section class="card">
+        <p class="inline-note">Need a personalized shortlist? <a href="../quiz/">Take the quiz</a> and compare your top 3 systems.</p>
+      </section>
+    </main>
+
+    <footer class="foot-disclosure">
+      <div class="footer-inner">
+        <p><strong>Disclosure:</strong> Some links are affiliate links. If you click and buy, we may earn a commission at no extra cost to you.</p>
+        <p class="inline-note">Driver assistance features are support tools and require an attentive driver.</p>
+        <div class="footer-links" aria-label="Footer links">
+          <a href="../">Home</a>
+          <a href="../quiz/">Quiz</a>
+          <a href="../rankings/">Rankings</a>
+          <a href="../guides/">Guides</a>
+          <a href="../glossary/">Glossary</a>
+          <a href="../about/">About &amp; Disclaimer</a>
+        </div>
+      </div>
+    </footer>
+
+    <script type="module" src="../assets/js/rankings.js"></script>
+  </body>
+</html>
